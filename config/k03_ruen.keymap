@@ -287,7 +287,7 @@
 &kp ESC   &none      &none     &none     &none      &none                          &kp PERCENT   &kp HASH              &kp AMPERSAND  &kp DOLLAR              &kp CARET     &kp BACKSPACE
 &kp CAPS  &none      &none     &none     &none      &none                          &kp GRAVE     &morf_left_parent_en  &kp MINUS      &morf_right_parent_en   &none         &kp PIPE
 &kp TAB   &kp LCTRL  &kp LWIN  &kp LALT  &kp LSHFT  &none                          &kp APOS      &morf_less_than_en    &kp EQUAL      &morf_greather_than_en  &kp SLASH     &kp BACKSLASH
-&none     &none      &none     &none     &none      &none  &none        &kp EXCL   &kp QUESTION  &kp ASTRK             &kp AT_SIGN    &morf_comma_en          &morf_dot_en  &kp DEL
+&trans    &none      &none     &none     &none      &none  &none        &kp EXCL   &kp QUESTION  &kp ASTRK             &kp AT_SIGN    &morf_comma_en          &morf_dot_en  &kp DEL
                      &none     &none     &mo 7      &none  &kp SPACE    &kp ENTER  &none         &none                 &none          &none
             >;
 
