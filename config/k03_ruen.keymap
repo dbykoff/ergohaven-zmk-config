@@ -6,11 +6,158 @@
 
 / {
     behaviors {
-        enc_vol: enc_vol {
-            compatible = "zmk,behavior-sensor-rotate";
-            label = "ENC_VOL";
-            #sensor-binding-cells = <0>;
-            bindings = <&kp C_VOL_UP>, <&kp C_VOL_DN>;
+        morf_slash_en: morf_slash_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_SLASH_EN";
+            bindings = <&kp SLASH>, <&kp BACKSLASH>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_dot_en: morf_dot_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_DOT_EN";
+            bindings = <&kp DOT>, <&kp COLON>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_comma_en: morf_comma_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_COMMA_EN";
+            bindings = <&kp COMMA>, <&kp SEMI>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_left_parent_en: morf_left_parent_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_LEFT_PARENT_EN";
+            bindings = <&kp LEFT_PARENTHESIS>, <&kp LEFT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_right_parent_en: morf_right_parent_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_RIGHT_PARENT_EN";
+            bindings = <&kp RIGHT_PARENTHESIS>, <&kp RIGHT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_greather_than_en: morf_greather_than_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_GREATHER_THAN_EN";
+            bindings = <&kp GREATER_THAN>, <&kp RIGHT_BRACE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_less_than_en: morf_less_than_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_LESS_THAN_EN";
+            bindings = <&kp LESS_THAN>, <&kp LEFT_BRACE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        hrm: hrm {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HRM";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            flavor = "balanced";
+        };
+
+        morf_dot_ru: morf_dot_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_DOT_RU";
+            bindings = <&kp RU_PERIOD>, <&kp RU_COLON>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_comma_ru: morf_comma_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_COMMA_RU";
+            bindings = <&kp RU_COMMA>, <&kp RU_SEMI>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_left_parent_ru: morf_left_parent_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_LEFT_PARENT_RU";
+            bindings = <&kp LEFT_PARENTHESIS>, <&en LEFT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_right_parent_ru: morf_right_parent_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_RIGHT_PARENT_RU";
+            bindings = <&kp RIGHT_PARENTHESIS>, <&en RIGHT_BRACKET>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_greather_than_ru: morf_greather_than_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_GREATHER_THAN_RU";
+            bindings = <&en GREATER_THAN>, <&en RIGHT_BRACE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_less_than_ru: morf_less_than_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_LESS_THAN_RU";
+            bindings = <&en LESS_THAN>, <&en LEFT_BRACE>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_slash_ru: morf_slash_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_SLASH_RU";
+            bindings = <&kp RU_SLASH>, <&kp RU_BACKSLASH>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_question_en: morf_question_en {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_QUESTION_EN";
+            bindings = <&kp QUESTION>, <&kp EXCLAMATION>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
+        morf_question_ru: morf_question_ru {
+            compatible = "zmk,behavior-mod-morph";
+            label = "MORF_QUESTION_RU";
+            bindings = <&kp RU_QUESTION>, <&kp EXCLAMATION>;
+
+            #binding-cells = <0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
 
@@ -19,7 +166,7 @@
 
         cmben {
             bindings = <&layer_en>;
-            key-positions = <15 16>;
+            key-positions = <16 15>;
             layers = <1>;
         };
 
@@ -34,7 +181,7 @@
         to_ru: to_ru {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(LC(N2))>;
+            bindings = <&kp LC(N2)>;
             label = "TO_RU";
             wait-ms = <0>;
             tap-ms = <30>;
@@ -43,7 +190,7 @@
         to_en: to_en {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LS(LC(N1))>;
+            bindings = <&kp LC(N1)>;
             label = "TO_EN";
             wait-ms = <0>;
             tap-ms = <30>;
@@ -91,61 +238,57 @@
 
         en {
             bindings = <
-&kp GRAVE  &kp N1  &kp N2    &kp N3    &kp N4     &kp N5                          &kp N6  &kp N7     &kp N8     &kp N9    &kp N0    &kp BSPC
-&kp ESC    &kp Q   &kp W     &kp E     &kp R      &kp T                           &kp Y   &kp U      &kp I      &kp O     &kp P     &kp BSLH
-&kp TAB    &kp A   &kp S     &kp D     &kp F      &kp G                           &kp H   &kp J      &kp K      &kp L     &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z   &kp X     &kp C     &kp V      &kp B   &kp LBKT     &kp RBKT   &kp N   &kp M      &kp COMMA  &kp DOT   &kp FSLH  &kp RSHFT
-                   &kp LGUI  &kp LALT  &kp LCTRL  &mo 2   &kp SPACE    &kp ENTER  &mo 3   &kp RCTRL  &kp RALT   &kp RGUI
+&kp ESC   &none         &none            &none            &none         &none                          &none      &none         &none            &none            &none         &kp BACKSPACE
+&kp CAPS  &kp B         &kp L            &kp D            &kp W         &kp Z                          &kp GRAVE  &kp F         &kp O            &kp U            &kp J         &none
+&kp TAB   &hrm LCTRL N  &hrm LEFT_GUI R  &hrm LEFT_ALT T  &hrm LSHFT S  &kp G                          &kp Y      &hrm LSHFT H  &hrm LEFT_ALT A  &hrm LEFT_WIN E  &hrm LCTRL I  &none
+&none     &kp Q         &kp X            &kp M            &kp C         &kp V  &none        &none      &none      &kp K         &kp P            &morf_comma_en   &morf_dot_en  &kp DELETE
+                        &none            &none            &mo 3         &mo 2  &kp SPACE    &kp ENTER  &mo 4      &mo 6         &none            &none
             >;
 
-            display-name = "Base";
-            sensor-bindings =
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>;
+            display-name = "En";
         };
 
         ru {
             display-name = "Ru";
             bindings = <
-&kp GRAVE  &kp N1                   &kp N2                &kp N3              &kp N4              &kp N5                                                               &kp N6              &kp N7                     &kp N8               &kp N9                 &kp N0               &kp BSPC
-&kp ESC    &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_TSE   &kp RU_CYRILLIC_U   &kp RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE                                                   &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_GHE        &kp RU_CYRILLIC_SHA  &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_ZE   &kp BSLH
-&kp TAB    &kp RU_CYRILLIC_EF       &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_VE  &kp RU_CYRILLIC_A   &kp RU_CYRILLIC_PE                                                   &kp RU_CYRILLIC_ER  &kp RU_CYRILLIC_O          &kp RU_CYRILLIC_EL   &kp RU_CYRILLIC_DE     &kp RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E
-&kp LSHFT  &kp RU_CYRILLIC_YA       &kp RU_CYRILLIC_CHE   &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_I   &kp RU_CYRILLIC_HA    &kp RU_CYRILLIC_HARD_SIGN  &kp RU_CYRILLIC_TE  &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_BE   &kp RU_CYRILLIC_YU     &kp RU_DOT           &kp RSHFT
-                                    &kp LGUI              &kp LALT            &kp LCTRL           &mo 2               &kp SPACE             &kp ENTER                  &mo 4               &kp RCTRL                  &kp RALT             &kp RGUI
+&kp ESC   &none                      &none                     &none                         &none                      &none                                                                        &none                 &none                      &none                        &none                     &none                     &kp BACKSPACE
+&kp CAPS  &kp RU_CYRILLIC_BE         &kp RU_CYRILLIC_EL        &kp RU_CYRILLIC_DE            &kp RU_CYRILLIC_SHA        &kp RU_CYRILLIC_ZE                                                           &kp RU_CYRILLIC_ZHE   &kp RU_CYRILLIC_EF         &kp RU_CYRILLIC_O            &kp RU_CYRILLIC_U         &kp RU_CYRILLIC_YU        &kp RU_CYRILLIC_SHORT_I
+&kp TAB   &hrm LCTRL RU_CYRILLIC_EN  &hrm LWIN RU_CYRILLIC_ER  &hrm LEFT_ALT RU_CYRILLIC_TE  &hrm LSHFT RU_CYRILLIC_ES  &kp RU_CYRILLIC_GHE                                                          &kp RU_CYRILLIC_E     &hrm LSHFT RU_CYRILLIC_HA  &hrm LEFT_ALT RU_CYRILLIC_A  &hrm LWIN RU_CYRILLIC_IE  &hrm LCTRL RU_CYRILLIC_I  &kp RU_CYRILLIC_YA
+&none     &kp RU_CYRILLIC_CHE        &kp RU_CYRILLIC_SHCHA     &kp RU_CYRILLIC_EM            &kp RU_CYRILLIC_TSE        &kp RU_CYRILLIC_VE   &kp RU_CYRILLIC_HARD_SIGN    &kp RU_CYRILLIC_SOFT_SIGN  &kp RU_CYRILLIC_YERU  &kp RU_CYRILLIC_KA         &kp RU_CYRILLIC_PE           &morf_comma_ru            &morf_dot_ru              &kp DELETE
+                                     &none                     &none                         &mo 3                      &mo 2                &kp SPACE                    &kp ENTER                  &mo 5                 &mo 6                      &none                        &kp RU_CYRILLIC_IO
             >;
-
-            sensor-bindings =
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>,
-                <&enc_vol>;
         };
 
         nav {
             bindings = <
-&kp F1  &kp F2  &kp F3        &kp F4    &kp F5         &kp F6                     &kp F7           &kp F8  &kp F9  &kp F10  &kp F11  &kp F12
-&trans  &trans  &kp HOME      &kp UP    &kp END        &kp INS                    &kp PG_UP        &kp N7  &kp N8  &kp N9   &trans   &trans
-&trans  &trans  &kp LEFT      &kp DOWN  &kp RIGHT      &kp RET                    &kp PG_DN        &kp N4  &kp N5  &kp N6   &trans   &trans
-&trans  &trans  &kp LC(LEFT)  &kp CAPS  &kp LC(RIGHT)  &kp DEL  &trans    &trans  &kp PRINTSCREEN  &kp N1  &kp N2  &kp N3   &trans   &trans
-                &trans        &trans    &trans         &trans   &trans    &trans  &mo 5            &trans  &kp N0  &trans
+&trans  &none      &none     &none     &none      &none                          &none          &none               &none           &none                &none    &kp BACKSPACE
+&trans  &none      &none     &none     &none      &none                          &kp PAGE_UP    &kp HOME            &kp UP_ARROW    &kp END              &none    &none
+&trans  &kp LCTRL  &kp LWIN  &kp LALT  &kp LSHFT  &none                          &kp PAGE_DOWN  &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT            &none    &none
+&trans  &none      &none     &none     &none      &none  &none        &none      &none          &kp LC(LEFT_ARROW)  &none           &kp LC(RIGHT_ARROW)  &kp INS  &kp DELETE
+                   &none     &none     &none      &none  &kp SPACE    &kp ENTER  &none          &none               &none           &none
             >;
 
             display-name = "Nav";
         };
 
+        num {
+            display-name = "Num";
+            bindings = <
+&trans  &none      &none     &none     &none      &none                          &none         &none   &none   &none   &none           &kp BACKSPACE
+&trans  &none      &none     &none     &none      &none                          &kp KP_MINUS  &kp N7  &kp N8  &kp N9  &none           &none
+&trans  &kp LCTRL  &kp LGUI  &kp LALT  &kp LSHFT  &none                          &kp KP_PLUS   &kp N4  &kp N5  &kp N6  &kp ASTRK       &kp KP_DIVIDE
+&trans  &none      &none     &none     &none      &none  &none        &none      &kp N0        &kp N1  &kp N2  &kp N3  &kp LS(KP_DOT)  &kp DELETE
+                   &none     &none     &none      &none  &kp SPACE    &kp ENTER  &none         &none   &kp N0  &none
+            >;
+        };
+
         sym_en {
             bindings = <
-&trans  &trans     &kp AT    &kp DLLR   &kp HASH  &trans                       &trans     &trans    &kp CARET  &trans    &trans    &trans
-&trans  &trans     &kp LT    &kp EQUAL  &kp GT    &kp GRAVE                    &trans     &kp LBKT  &kp UNDER  &kp RBKT  &trans    &trans
-&trans  &kp BSLH   &kp LPAR  &kp MINUS  &kp RPAR  &kp PLUS                     &kp PRCNT  &kp LBRC  &kp SEMI   &kp RBRC  &kp EXCL  &kp QUESTION
-&trans  &kp COMMA  &kp STAR  &kp COLON  &kp FSLH  &trans     &trans    &trans  &trans     &kp PIPE  &kp TILDE  &kp AMPS  &kp DOT   &trans
-                   &trans    &trans     &trans    &mo 5      &trans    &trans  &trans     &trans    &trans     &trans
+&kp ESC   &none      &none     &none     &none      &none                          &kp PERCENT   &kp HASH              &kp AMPERSAND  &kp DOLLAR              &kp CARET     &kp BACKSPACE
+&kp CAPS  &none      &none     &none     &none      &none                          &kp GRAVE     &morf_left_parent_en  &kp MINUS      &morf_right_parent_en   &none         &kp PIPE
+&kp TAB   &kp LCTRL  &kp LWIN  &kp LALT  &kp LSHFT  &none                          &kp APOS      &morf_less_than_en    &kp EQUAL      &morf_greather_than_en  &kp SLASH     &kp BACKSLASH
+&trans    &none      &none     &none     &none      &none  &none        &kp EXCL   &kp QUESTION  &kp ASTRK             &kp AT_SIGN    &morf_comma_en          &morf_dot_en  &kp DEL
+                     &none     &none     &mo 7      &none  &kp SPACE    &kp ENTER  &none         &none                 &none          &none
             >;
 
             display-name = "Symbols";
@@ -154,12 +297,24 @@
         sym_ru {
             display-name = "Symbols";
             bindings = <
-&trans  &trans        &en AT        &en DLLR      &en HASH     &trans                           &trans          &trans    &en CARET    &trans    &trans      &trans
-&trans  &trans        &en LT        &kp EQUAL     &en GT       &en GRAVE                        &trans          &en LBKT  &kp UNDER    &en RBKT  &trans      &trans
-&trans  &kp RU_BSLH   &kp LPAR      &kp MINUS     &kp RPAR     &kp PLUS                         &kp RU_PERCENT  &en LBRC  &kp RU_SEMI  &en RBRC  &kp EXCL    &kp RU_QUESTION
-&trans  &kp RU_COMMA  &kp RU_ASTRK  &kp RU_COLON  &kp RU_FSLH  &kp RU_NUMERO  &trans    &trans  &trans          &en PIPE  &en TILDE    &en AMPS  &kp RU_DOT  &trans
-                      &trans        &trans        &trans       &mo 5          &trans    &trans  &trans          &trans    &trans       &trans
+&kp ESC   &none      &none     &none     &none      &none                            &kp RU_PERCENT   &en HASH              &en AMPERSAND  &en DOLLAR              &en CARET     &kp BACKSPACE
+&kp CAPS  &none      &none     &none     &none      &none                            &en GRAVE        &morf_left_parent_ru  &kp MINUS      &morf_right_parent_ru   &none         &en PIPE
+&kp TAB   &kp LCTRL  &kp LWIN  &kp LALT  &kp LSHFT  &none                            &en APOS         &morf_less_than_ru    &kp EQUAL      &morf_greather_than_ru  &kp RU_SLASH  &kp RU_BACKSLASH
+&none     &none      &none     &none     &none      &none  &none        &kp RU_EXCL  &kp RU_QUESTION  &kp RU_ASTRK          &en AT_SIGN    &morf_comma_ru          &morf_dot_ru  &kp DEL
+                     &none     &none     &mo 7      &none  &kp SPACE    &kp ENTER    &none            &none                 &none          &none
             >;
+        };
+
+        fun {
+            bindings = <
+&trans  &none      &none     &none     &none      &none                          &none    &none   &none   &none   &none  &trans
+&trans  &none      &none     &none     &none      &none                          &kp F10  &kp F7  &kp F8  &kp F9  &none  &none
+&trans  &kp LCTRL  &kp LWIN  &kp LALT  &kp LSHFT  &none                          &kp F11  &kp F4  &kp F5  &kp F6  &none  &none
+&trans  &none      &none     &none     &none      &none  &none        &none      &kp F12  &kp F1  &kp F2  &kp F3  &none  &trans
+                   &none     &none     &mo 7      &none  &kp SPACE    &kp ENTER  &none    &none   &none   &none
+            >;
+
+            label = "Fun";
         };
 
         adj {
